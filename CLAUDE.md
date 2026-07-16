@@ -37,3 +37,10 @@ Test sandbox for learning and experimenting with Claude Code.
      decisions you've made, etc. -->
 
 - Keep explanations beginner-friendly.
+
+## Daily Log
+
+<!-- Automatically appended once a day by a scheduled Routine (a test of daily
+     scheduling). Newest entries go at the bottom. -->
+
+- 2026-07-16: Daily-update Routine set up.
